@@ -1,39 +1,105 @@
-<!doctype html>
-<html>
-  <head>
-    <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>해원의 문: Soul Defense — Official Page</title>
+  <meta name="description" content="한국 전통 설화 수호 영웅과 4티어 조선 전술 타워로 100스테이지를 수호하는 네오 조선 타워디펜스 RPG — 해원의 문: Soul Defense">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at 50% 0%, #231c3d 0%, #0e0c1a 65%);
+      color: #e8dec8;
+      line-height: 1.75;
+      min-height: 100vh;
+      padding: 48px 20px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: rgba(24, 21, 42, 0.92);
+      border: 1px solid #3c325c;
+      border-radius: 16px;
+      padding: 44px 36px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: #ffd67a;
+      background: rgba(245, 185, 75, 0.14);
+      border: 1px solid rgba(245, 190, 90, 0.45);
+      border-radius: 6px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+    h1 { color: #ffe08a; font-size: 2.2rem; margin-bottom: 4px; }
+    .sub { color: #b8b0cc; font-size: 1.05rem; margin-bottom: 28px; }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #f5bd4f, #d98a26);
+      color: #161124;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 10px;
+      margin-bottom: 32px;
+    }
+    .cta:hover { filter: brightness(1.07); }
+    h2 {
+      color: #f0c46c;
+      font-size: 1.12rem;
+      margin: 26px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #2f284a;
+    }
+    ul { padding-left: 20px; color: #cbc2b0; }
+    li { margin-bottom: 7px; }
+    .links {
+      margin-top: 36px;
+      padding-top: 22px;
+      border-top: 1px solid #2f284a;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.92rem;
+    }
+    .links a { color: #ffd67a; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
+    .footer { margin-top: 18px; color: #7e7796; font-size: 0.85rem; }
+  </style>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(regs) {
+        for (let r of regs) { r.unregister(); }
+      });
+    }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">KOREAN FOLKLORE TOWER DEFENSE RPG</span>
+    <h1>🏮 해원의 문: Soul Defense</h1>
+    <p class="sub">한국 전통 설화 속 4인의 수호 영웅과 8종 4티어 조선 전술 타워로 100스테이지를 수호하라!</p>
 
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.gatewayofregrets.app">Google Play에서 다운로드</a>
 
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+    <h2>주요 특징 · Key Features</h2>
+    <ul>
+      <li><strong>4종 수호 타워 × 8종 4티어 분기 전직</strong> — 신기전 연사, 천궁 저격, 철갑 3인대, 암행 검객, 뇌전 연쇄, 빙결 저주, 화차 초광역, 천둥 기절포 및 인접 시너지</li>
+      <li><strong>4인의 설화 영웅 직접 조종</strong> — 깨비 · 구미호 · 강림도령 · 바리공주 드래그 이동 및 필살기 연출</li>
+      <li><strong>5챕터 100스테이지 &amp; 로그라이트 신령의 축복</strong> — 5대 보스 2페이즈 폭주, 무한의 탑, 오늘의 요괴 토벌, 1:1 비동기 고스트 대결</li>
+      <li><strong>글로벌 6개국어 지원</strong> — 한국어 · English · 日本語 · 简体中文 · Tiếng Việt · हिन्दी</li>
+    </ul>
 
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-    <base href="/defense/" />
-
-    <meta charset="UTF-8" />
-    <meta content="IE=Edge" http-equiv="X-UA-Compatible" />
-    <meta name="description" content="A new Flutter project." />
-
-    <!-- iOS meta tags & icons -->
-    <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <meta name="apple-mobile-web-app-title" content="haewon_defense" />
-    <link rel="apple-touch-icon" href="icons/Icon-192.png" />
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="favicon.png" />
-
-    <title>haewon_defense</title>
-    <link rel="manifest" href="manifest.json" />
-  </head>
-  <body>
-    <script src="flutter_bootstrap.js" async></script>
-
-  </body>
+    <div class="links">
+      <a href="https://h2techjun.github.io/defense/privacy_policy.html">개인정보처리방침 (Privacy Policy)</a>
+      <a href="https://h2techjun.github.io/defense/terms_of_service.html">서비스 이용약관 (Terms of Service)</a>
+      <a href="mailto:h2techjun@gmail.com">고객지원: h2techjun@gmail.com</a>
+    </div>
+    <p class="footer">© 에이치투테크 (h2techjun). All rights reserved.</p>
+  </div>
+</body>
 </html>
