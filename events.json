@@ -1,0 +1,56 @@
+{
+  "active_event": {
+    "id": "grand_open_2026",
+    "title": {
+      "ko": "★ 해원의 문 런칭 기념 축제!",
+      "en": "★ Gateway of Regrets Launch Festival!",
+      "ja": "★ 解怨の門 リリース記念祭！",
+      "zh": "★ 解怨之门 首发庆典！",
+      "vi": "★ Lễ Hội Ra Mắt Cổng Giải Oán!",
+      "hi": "★ मुक्ति का द्वार लॉन्च उत्सव!"
+    },
+    "desc": {
+      "ko": "축제 기간 동안 모든 스테이지 클리어 골드 보상 1.5배 적용!",
+      "en": "Earn 1.5x Stage Clear Gold Rewards throughout the festival!",
+      "ja": "期間中、全ステージクリア時のゴールド報酬が1.5倍！",
+      "zh": "庆典期间所有通关金币奖励提升至 1.5 倍！",
+      "vi": "Nhận x1.5 Vàng thưởng vượt màn trong suốt lễ hội!",
+      "hi": "उत्सव के दौरान सभी चरणों पर 1.5x सोना इनाम!"
+    },
+    "episode_card": {
+      "tag": {
+        "ko": "EPISODE I  ·  쌍문의 개막",
+        "en": "EPISODE I  ·  TWIN GATES AWAKEN",
+        "ja": "EPISODE I  ·  双門の開幕",
+        "zh": "EPISODE I  ·  双门启幕",
+        "vi": "EPISODE I  ·  SONG MÔN KHAI MỞ",
+        "hi": "EPISODE I  ·  युगल द्वार का उदय"
+      },
+      "headline": {
+        "ko": "붉은 월식, 깨어난 쌍문의 봉인",
+        "en": "Crimson Eclipse Over the Twin Gates",
+        "ja": "紅き月食、目覚めし双門の封印",
+        "zh": "赤月蚀天，双门封印觉醒",
+        "vi": "Nguyệt Thực Đỏ Trên Đỉnh Song Môn",
+        "hi": "लाल चंद्रग्रहण और युगल द्वार की मुहर"
+      },
+      "lore": {
+        "ko": "원혼의 파도가 두 성문을 덮친다 — 동료 수호자와 함께 해원의 밤을 밝혀라.",
+        "en": "Waves of restless spirits surge upon Twin Gates — stand together and purify the night.",
+        "ja": "怨霊の波が二つの城門へ押し寄せる — 仲間と共に解怨の夜を照らせ。",
+        "zh": "怨灵狂潮席卷双门 — 与同伴并肩点亮解怨之夜。",
+        "vi": "Sóng oán linh tràn về hai cổng thành — sát cánh cùng đồng đội thanh tẩy màn đêm.",
+        "hi": "अशांत आत्माओं की लहरें दोनों द्वारों पर उमड़ रही हैं — साथ मिलकर रात को शुद्ध करें।"
+      }
+    },
+    "period": "2026-12-01 ~ 2027-03-31",
+    "start_date": "2026-12-01",
+    "end_date": "2027-03-31",
+    "gold_mult": 1.5
+  },
+  "coupons": {
+    "HAEWON2026": { "gems": 100, "gold": 1000, "scrolls": 0, "enabled": true, "expire": "2027-03-31", "desc": "그랜드 오픈 기념 쿠폰" },
+    "WELCOME100": { "gems": 50, "gold": 500, "scrolls": 0, "enabled": true, "expire": "2027-03-31", "desc": "신규 수호자 환영 쿠폰" },
+    "MINERVA": { "gems": 80, "gold": 500, "scrolls": 2, "enabled": true, "expire": "2027-03-31", "desc": "미네르바 시크릿 쿠폰" }
+  }
+}
