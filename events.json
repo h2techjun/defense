@@ -49,8 +49,36 @@
     "gold_mult": 1.5
   },
   "coupons": {
-    "HAEWON2026": { "gems": 100, "gold": 1000, "scrolls": 0, "enabled": true, "expire": "2027-03-31", "desc": "그랜드 오픈 기념 쿠폰" },
-    "WELCOME100": { "gems": 50, "gold": 500, "scrolls": 0, "enabled": true, "expire": "2027-03-31", "desc": "신규 수호자 환영 쿠폰" },
-    "MINERVA": { "gems": 80, "gold": 500, "scrolls": 2, "enabled": true, "expire": "2027-03-31", "desc": "미네르바 시크릿 쿠폰" }
-  }
+    "HAEWON2026": {
+      "gems": 100,
+      "gold": 1000,
+      "scrolls": 0,
+      "enabled": true,
+      "expire": "2027-03-31",
+      "desc": "그랜드 오픈 기념 쿠폰"
+    },
+    "WELCOME100": {
+      "gems": 50,
+      "gold": 500,
+      "scrolls": 0,
+      "enabled": true,
+      "expire": "2027-03-31",
+      "desc": "신규 수호자 환영 쿠폰"
+    },
+    "MINERVA": {
+      "gems": 80,
+      "gold": 500,
+      "scrolls": 2,
+      "enabled": true,
+      "expire": "2027-03-31",
+      "desc": "미네르바 시크릿 쿠폰"
+    }
+  },
+  "vip_coupons": [
+    {
+      "hash": "819fb5bdf3805de7cde8c8ecdf8615e901b02d99d10b596fb68bfd44e8db7cc9",
+      "vip_days": 30,
+      "expire": "2027-12-18"
+    }
+  ]
 }
